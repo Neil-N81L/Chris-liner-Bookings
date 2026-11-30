@@ -138,7 +138,7 @@ The fares, stop times and payment text are placeholders in the `settings` table:
 - fare from Windhoek to each stop
 - hours from Windhoek to each stop
 - minimum fare
-- departure time for each direction (pick-up points are set: Windhoek at Wika Service Station, Oranjemund at the Taxi Rank)
+- (done: departures are Windhoek 06:30 from Wika Service Station, Oranjemund 06:00 from the Taxi Rank)
 - payment instructions, including bank details for EFT
 
 Send the real values and Claude will update them.
